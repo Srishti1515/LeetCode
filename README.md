@@ -66,6 +66,7 @@ This repository documents my journey of learning **Data Structures & Algorithms 
 | [0974-subarray-sums-divisible-by-k](https://github.com/Srishti1515/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1470-shuffle-the-array](https://github.com/Srishti1515/LeetCode/tree/master/1470-shuffle-the-array) |
 | [1512-number-of-good-pairs](https://github.com/Srishti1515/LeetCode/tree/master/1512-number-of-good-pairs) |
+| [1584-min-cost-to-connect-all-points](https://github.com/Srishti1515/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Srishti1515/LeetCode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/Srishti1515/LeetCode/tree/master/2446-determine-if-two-events-have-conflict) |
 ## Linked List
@@ -223,6 +224,7 @@ This repository documents my journey of learning **Data Structures & Algorithms 
 | [0547-number-of-provinces](https://github.com/Srishti1515/LeetCode/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/Srishti1515/LeetCode/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Srishti1515/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1584-min-cost-to-connect-all-points](https://github.com/Srishti1515/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -328,4 +330,21 @@ This repository documents my journey of learning **Data Structures & Algorithms 
 | ------- |
 | [0200-number-of-islands](https://github.com/Srishti1515/LeetCode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Srishti1515/LeetCode/tree/master/0547-number-of-provinces) |
+| [1584-min-cost-to-connect-all-points](https://github.com/Srishti1515/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Srishti1515/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Srishti1515/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Srishti1515/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Srishti1515/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->
